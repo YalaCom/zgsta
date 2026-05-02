@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фонд Поддержки ЗГС ЦА</title>
+    <style>
+        :root {
+            --primary: #00ff88;
+            --bg: #0a0a0a;
+            --card-bg: #161616;
+            --text: #e0e0e0;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-image: radial-gradient(circle at 50% 50%, #1a1a1a 0%, #000 100%);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 600px;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 0 30px rgba(0, 255, 136, 0.1);
+            border: 1px solid #333;
+            text-align: center;
+        }
+
+        h1 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 24px;
+        }
+
+        .subtitle {
+            color: #888;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .goal-bar {
+            background: #333;
+            height: 10px;
+            border-radius: 5px;
+            margin: 20px 0;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .progress {
+            background: var(--primary);
+            height: 100%;
+            width: 75%; /* Пример прогресса */
+            box-shadow: 0 0 10px var(--primary);
+            transition: width 1s ease-in-out;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        .item-list {
+            text-align: left;
+            background: #111;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 3px solid var(--primary);
+        }
+
+        .item-list h3 {
+            margin-top: 0;
+            color: #fff;
+        }
+
+        .item-list ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .item-list li {
+            margin: 10px 0;
+            display: flex;
+            justify-content: space-between;
+            color: #aaa;
+        }
+
+        .btn {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+            padding: 15px 40px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 50px;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: var(--primary);
+            color: #000;
+            box-shadow: 0 0 20px var(--primary);
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>ЗГС ЦА: Апгрейд</h1>
+        <p class="subtitle">Инициатива по улучшению качества связи губернатора</p>
+
+        <div class="stats">
+            <span>Собрано: 7500$</span>
+            <span>Цель: 10000$</span>
+        </div>
+
+        <div class="goal-bar">
+            <div class="progress"></div>
+        </div>
+
+        <div class="item-list">
+            <h3>Цель сбора:</h3>
+            <ul>
+                <li><span>Новый конденсаторный микрофон</span> <span>✅</span></li>
+                <li><span>Звукоизоляционная панель</span> <span>⏳</span></li>
+                <li><span>Лицензия на ПО шумоподавления</span> <span>❌</span></li>
+            </ul>
+        </div>
+
+        <!-- Кнопка не ведет на оплату, это демонстрация -->
+        <a href="#" class="btn" onclick="alert('Это демо-сайт. Реальный сбор средств через такие формы запрещен правилами.')">Поддержать проект</a>
+
+        <div class="footer">
+            Arizona RP | Fan Made Interface<br>
+            Не является официальным сайтом государства
+        </div>
+    </div>
+
+</body>
+</html>
